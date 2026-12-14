@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete your data — Thai Checkers (หมากฮอสไทย)</title>
+<meta name="description" content="How to request deletion of data held by Thai Checkers for Android, what is deleted, what is kept, and how long it takes.">
+<style>
+  :root {
+    --field: #0f766e;
+    --field-dark: #094742;
+    --ink: #1b2320;
+    --muted: #5b6663;
+    --paper: #fbf6ee;
+    --card: #ffffff;
+    --line: #e3ddd2;
+    --gold: #ffd166;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 17px/1.65 -apple-system, "Segoe UI", "Noto Sans Thai", Roboto, system-ui, sans-serif;
+  }
+  header {
+    background: linear-gradient(180deg, var(--field), var(--field-dark));
+    color: #f4fffc;
+    padding: 44px 24px 38px;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  header .board { display: flex; gap: 6px; margin-bottom: 22px; }
+  header .board i {
+    width: 22px; height: 22px; border-radius: 4px; display: block;
+    background: var(--gold); opacity: .9;
+  }
+  header .board i:nth-child(even) { background: #ffffff33; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 8px; letter-spacing: -.01em; }
+  header p { margin: 0; opacity: .85; }
+  main { padding: 36px 24px 64px; }
+  h2 {
+    font-size: 1.15rem; margin: 2.2em 0 .5em; letter-spacing: -.01em;
+    padding-bottom: .35em; border-bottom: 1px solid var(--line);
+  }
+  h2:first-of-type { margin-top: 0; }
+  p, li { color: var(--ink); }
+  ul, ol { padding-left: 1.2em; }
+  li { margin: .4em 0; }
+  strong { font-weight: 650; }
+  a { color: var(--field); }
+  .meta {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 16px 18px; margin: 0 0 26px; color: var(--muted); font-size: .95rem;
+  }
+  .meta b { color: var(--ink); }
+  .note {
+    background: #fff8e6; border: 1px solid #f0e0b8; border-radius: 12px;
+    padding: 14px 16px; margin: 1.2em 0; font-size: .97rem;
+  }
+  .thai { border-top: 3px solid var(--line); margin-top: 3em; padding-top: 1em; }
+  footer {
+    border-top: 1px solid var(--line); margin-top: 40px; padding-top: 18px;
+    color: var(--muted); font-size: .9rem;
+  }
+  code { background: #efe9de; padding: .1em .35em; border-radius: 4px; font-size: .92em; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="board"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <h1>Delete your data</h1>
+    <p>Thai Checkers · หมากฮอสไทย · Android</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="meta">
+    <b>Applies to:</b> Thai Checkers for Android (<code>com.makhos.thai_checkers</code>) ·
+    <b>Contact:</b> <a href="mailto:spichai2020@gmail.com?subject=Data%20deletion%20request%20-%20Thai%20Checkers">spichai2020@gmail.com</a>
+  </div>
+
+  <p>Thai Checkers has no accounts, no sign-in and no profile. There is no user
+  database to delete, so most of your data is already under your control. This
+  page explains exactly what can be deleted, how to ask for it, and what remains.</p>
+
+  <h2>1. Delete data on your own device (immediate)</h2>
+  <p>Everything the app stores locally — settings, match history, strategy codex,
+  and your in-progress online seat — is deleted when you clear the app's storage
+  or uninstall the app:</p>
+  <ol>
+    <li>Open <strong>Settings</strong> on your phone.</li>
+    <li>Go to <strong>Apps → Thai Checkers → Storage</strong>.</li>
+    <li>Tap <strong>Clear storage</strong>, or tap <strong>Uninstall</strong>.</li>
+  </ol>
+  <p>This takes effect immediately and cannot be undone.</p>
+
+  <h2>2. Request deletion of server-side data (by email)</h2>
+  <p>The only data the game server holds is the state of an online room: the room
+  code, which seats are taken, the display name you typed (if any), the moves of
+  the game, and the seat secret used to identify your seat. Rooms are held in
+  memory only and are dropped after one hour without a change.</p>
+  <p>To have any remaining room data deleted before that:</p>
+  <ol>
+    <li>Send an email to
+      <a href="mailto:spichai2020@gmail.com?subject=Data%20deletion%20request%20-%20Thai%20Checkers">spichai2020@gmail.com</a>
+      with the subject <strong>Data deletion request – Thai Checkers</strong>.</li>
+    <li>Include the <strong>room code</strong> shown in the game, and the
+      <strong>display name</strong> you used, if you set one.</li>
+  </ol>
+  <p>No account or personal identifier is required, and no proof of identity is
+  asked for, because the app never had an identity to begin with.</p>
+
+  <h2>3. What is deleted, what is kept, and how long it takes</h2>
+  <ul>
+    <li><strong>Deleted:</strong> the online room record for the room code you
+      name — room code, seat assignments, display name, move list and seat secret.</li>
+    <li><strong>Deleted:</strong> any copy of that room still held in the server's
+      memory, which happens within <strong>30 days</strong> of your request, and
+      usually within one hour automatically.</li>
+    <li><strong>Kept:</strong> nothing that identifies you. The app never
+      collected your name, email address, phone number, contacts, photos, files
+      or precise location, so there is nothing of that kind to delete.</li>
+    <li><strong>Kept, and outside the app's control:</strong> crash reports and
+      advertising identifiers handled by Google's SDKs. Crash reports are kept for
+      90 days and then deleted automatically by Crashlytics. Advertising
+      identifiers are controlled by your Android settings; you can reset or delete
+      them in <strong>Settings → Google → Ads</strong>, and you can withdraw ad
+      consent at any time in the app under <strong>Settings → Ad privacy
+      options</strong>.</li>
+    <li><strong>Purchases:</strong> if you ever bought something, the purchase
+      record is held by Google Play and by RevenueCat under their own policies;
+      Thai Checkers itself stores no purchase history.</li>
+  </ul>
+
+  <div class="note">
+    <strong>Response time:</strong> deletion requests are actioned within 30 days.
+    You will receive a confirmation email when the data has been deleted.
+  </div>
+
+  <h2>4. Related</h2>
+  <p>The full <a href="/thai-checkers-privacy/">privacy policy</a> describes everything the app does
+  with data, including online play, ad consent, purchases and crash reports.</p>
+
+  <div class="thai">
+    <h2>ลบข้อมูลของคุณ (ภาษาไทย)</h2>
+    <p>เกมหมากฮอสไทยไม่มีระบบบัญชี ไม่มีการเข้าสู่ระบบ และไม่เก็บชื่อ อีเมล
+    เบอร์โทร หรือตำแหน่งที่ตั้งของคุณ</p>
+    <p><strong>1. ลบข้อมูลในเครื่องด้วยตนเอง (ทันที)</strong> ไปที่
+    ตั้งค่า → แอป → หมากฮอสไทย → ที่จัดเก็บ → ล้างข้อมูล หรือถอนการติดตั้งแอป
+    ข้อมูลการตั้งค่า ประวัติการเล่น และรหัสห้องที่ค้างอยู่จะถูกลบทันที</p>
+    <p><strong>2. ขอลบข้อมูลฝั่งเซิร์ฟเวอร์ (ทางอีเมล)</strong> ข้อมูลบนเซิร์ฟเวอร์
+    มีเพียงสถานะห้องเล่นออนไลน์ (รหัสห้อง ที่นั่ง ชื่อที่แสดง รายการเดินหมาก)
+    ซึ่งเก็บไว้ในหน่วยความจำและลบอัตโนมัติภายใน 1 ชั่วโมงหลังจากไม่มีการเคลื่อนไหว
+    หากต้องการให้ลบก่อนกำหนด ส่งอีเมลมาที่
+    <a href="mailto:spichai2020@gmail.com?subject=Data%20deletion%20request%20-%20Thai%20Checkers">spichai2020@gmail.com</a>
+    หัวข้อ <strong>ขอลบข้อมูล – หมากฮอสไทย</strong> พร้อมระบุรหัสห้องและชื่อที่แสดง</p>
+    <p><strong>3. ระยะเวลา</strong> ดำเนินการลบภายใน 30 วัน และจะแจ้งยืนยันทางอีเมล
+    เมื่อลบเรียบร้อย รายงานข้อขัดข้อง (crash) เก็บไว้ 90 วันแล้วลบอัตโนมัติ
+    ส่วนรหัสโฆษณาจัดการได้ที่ ตั้งค่า → Google → โฆษณา และถอนความยินยอมโฆษณาได้ใน
+    เมนู ตั้งค่า → ตัวเลือกความเป็นส่วนตัวของโฆษณา ภายในแอป</p>
+  </div>
+
+  <footer>
+    <p>Thai Checkers · หมากฮอสไทย · <code>com.makhos.thai_checkers</code><br>
+    Last updated: 14 December 2026</p>
+  </footer>
+</main>
+</body>
+</html>
